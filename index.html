@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Srisaikiran Puchakayala portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for an applied AI and backend engineer. It shows a drawn diagram of an AI agent pipeline, work experience, technical skills, certifications, education and contact links. Similar to a developer résumé site or personal homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#4a5560,#a9b6be);--red:#e3120b;--slate:light-dark(#2e6f8e,#7fb6cf);--pale:light-dark(#e3ecf0,#18252c);--rule:light-dark(#cfd8dd,#2a3a43)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+a{color:var(--slate)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--rule)}
+nav .tab{background:var(--red);color:#fff;font-weight:600;padding:6px 12px;font-size:14px}
+nav a{text-decoration:none;color:var(--ink);font-size:15px}
+nav a:hover{color:var(--red)}
+</style>
+<nav class="band" style="padding-block:14px">
+  <span class="tab">Sai Kiran</span>
+  <a href="#work">Experience</a><a href="#skills">Skills</a><a href="#edu">Education</a><a href="#contact">Contact</a>
+</nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px)}
+.hero .role{font-size:19px;color:var(--slate);font-weight:600;margin:14px 0 10px}
+.hero p{max-width:62ch;color:var(--mute);margin:0 0 18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.cta a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);text-decoration:none;color:var(--ink);font-weight:600}
+.cta a.p{background:var(--red);border-color:var(--red);color:#fff}
+.cta a:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
+.art{background:var(--pale);padding:12px}
+.art svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+</style>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <h1>Srisaikiran Puchakayala</h1>
+   <div class="role">Forward Deployed Engineer and Applied AI Engineer</div>
+   <p>I build production AI systems for business teams: retrieval-augmented generation pipelines, LangChain and LangGraph agents, and the backend services and APIs that put them in front of users. 4+ years across Python, Java and cloud, currently at Baird in Milwaukee, WI.</p>
+   <div class="cta">
+    <a class="p" href="https://www.linkedin.com/in/sri-sai-kiran-reddy-05154b191/">LinkedIn</a>
+    <a href="https://github.com/psrisaikiran24">GitHub</a>
+    <a href="#contact">Contact</a>
+   </div>
+  </div>
+  <div class="art" aria-label="Diagram of an AI agent pipeline: documents flow into a vector store, an agent retrieves context and calls an LLM, and answers reach the user through an API">
+   <svg viewBox="0 0 560 360" role="img">
+    <defs>
+     <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a86a8"/><stop offset="1" stop-color="#2e6f8e"/></linearGradient>
+     <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b2f"/><stop offset="1" stop-color="#c40f09"/></linearGradient>
+    </defs>
+    <g fill="none" stroke="#8aa3b0" stroke-width="3" stroke-linecap="round">
+     <path d="M118 110 C170 110 170 180 214 180"/>
+     <path d="M118 250 C170 250 170 180 214 180"/>
+     <path d="M346 180 L406 180"/>
+     <path d="M280 236 L280 286"/>
+    </g>
+    <g font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle">
+     <rect x="28" y="80" width="96" height="62" rx="6" fill="#0d1a20" opacity=".15" transform="translate(5 6)"/>
+     <rect x="28" y="80" width="96" height="62" rx="6" fill="#ffffff" stroke="#2e6f8e" stroke-width="2"/>
+     <path d="M44 96h52M44 108h64M44 120h44" stroke="#9fb4bf" stroke-width="4" stroke-linecap="round"/>
+     <text x="76" y="162" fill="#2e6f8e">Documents</text>
+     <ellipse cx="76" cy="230" rx="44" ry="12" fill="url(#g1)"/>
+     <rect x="32" y="230" width="88" height="40" fill="url(#g1)"/>
+     <ellipse cx="76" cy="270" rx="44" ry="12" fill="#245a74"/>
+     <ellipse cx="76" cy="230" rx="44" ry="12" fill="#5aa2c2"/>
+     <text x="76" y="302" fill="#2e6f8e">Vector store</text>
+     <rect x="214" y="128" width="132" height="108" rx="10" fill="#0d1a20" opacity=".15" transform="translate(6 7)"/>
+     <rect x="214" y="128" width="132" height="108" rx="10" fill="url(#g2)"/>
+     <circle cx="252" cy="170" r="9" fill="#fff"/><circle cx="308" cy="170" r="9" fill="#fff"/>
+     <path d="M250 200 Q280 216 310 200" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+     <text x="280" y="258" fill="#c40f09">LangGraph agent</text>
+     <rect x="406" y="140" width="126" height="80" rx="40" fill="#0d1a20" opacity=".15" transform="translate(5 6)"/>
+     <rect x="406" y="140" width="126" height="80" rx="40" fill="#ffffff" stroke="#121212" stroke-width="2"/>
+     <text x="469" y="176" fill="#121212">LLM</text>
+     <text x="469" y="196" fill="#4a5560" font-weight="500" font-size="12">OpenAI · Anthropic</text>
+     <rect x="212" y="286" width="136" height="48" rx="6" fill="#121212"/>
+     <text x="280" y="315" fill="#ffffff">REST API → users</text>
+    </g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<style>
+.num{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.num div{padding:18px 16px;border-right:1px solid var(--rule)}
+.num div:last-child{border-right:0}
+.num b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:34px;color:var(--red);line-height:1}
+.num span{font-size:14px;color:var(--mute)}
+</style>
+<section class="band" style="padding-block:0 8px">
+ <div class="wrap num">
+  <div><b>4+</b><span>years building software</span></div>
+  <div><b>2</b><span>companies: Baird and Justpay Solutions</span></div>
+  <div><b>3</b><span>clouds: AWS, Azure, GCP</span></div>
+  <div><b>MS</b><span>Computer Science and Information Science</span></div>
+ </div>
+</section>
+
+<style>
+#work h2,#skills h2,#edu h2,#contact h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:22px}
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0}
+.job{padding:0 24px 8px 0;border-right:1px solid var(--rule);margin-right:24px}
+.job:last-child{border-right:0;margin-right:0}
+.job h3{font-size:24px}
+.job .meta{color:var(--slate);font-weight:600;margin:6px 0 12px;font-size:15px}
+.job ul{margin:0;padding-left:20px}
+.job li{margin-bottom:8px}
+.job .env{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:700px){.job{border-right:0;margin-right:0;padding-right:0;border-bottom:1px solid var(--rule);padding-bottom:20px;margin-bottom:20px}}
+</style>
+<section class="band" id="work">
+ <div class="wrap">
+  <h2>Experience</h2>
+  <div class="jobs" id="jobs"></div>
+ </div>
+</section>
+
+<style>
+#skills{background:var(--pale)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px 32px}
+.sk h3{font-size:19px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--bg);border:1px solid var(--rule);padding:5px 10px;font-size:14px}
+</style>
+<section class="band" id="skills">
+ <div class="wrap">
+  <h2>Skills</h2>
+  <div class="sk" id="sk"></div>
+ </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px 40px}
+.item{border-top:3px solid var(--ink);padding-top:12px}
+.item h3{font-size:20px}
+.item p{margin:6px 0 0;color:var(--mute)}
+</style>
+<section class="band" id="edu">
+ <div class="wrap two">
+  <div>
+   <h2>Education</h2>
+   <div class="item"><h3>MS, Computer Science and Information Science</h3><p>Concordia University Wisconsin, Jan 2024 to Feb 2026</p></div>
+   <div class="item" style="margin-top:18px"><h3>BS, Computer Science</h3><p>CVR College of Engineering, India, 2019 to 2023</p></div>
+  </div>
+  <div>
+   <h2>Certifications</h2>
+   <div class="item"><h3>AWS Certified AI Practitioner</h3><p>AIF-C01</p></div>
+   <div class="item" style="margin-top:18px"><h3>Microsoft Azure Fundamentals</h3><p>AZ-900</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#contact{background:#121212;color:#fff}
+#contact p{color:#c9d3d8;max-width:60ch}
+#contact .cta a{border-color:#fff;color:#fff}
+#contact .cta a.p{background:var(--red);border-color:var(--red)}
+.mail{font-size:18px;font-weight:600;margin:14px 0 20px;color:#fff}
+footer{font-size:13px;color:#9aa8b0;margin-top:28px}
+</style>
+<section class="band" id="contact">
+ <div class="wrap">
+  <h2>Let's talk</h2>
+  <p>Open to Applied AI, Forward Deployed, backend and full-stack engineering roles. Based in Milwaukee, WI.</p>
+  <div class="mail">psrisaikiran24@gmail.com</div>
+  <div class="cta">
+   <a class="p" href="mailto:psrisaikiran24@gmail.com">Email me</a>
+   <a href="https://www.linkedin.com/in/sri-sai-kiran-reddy-05154b191/">LinkedIn</a>
+   <a href="https://github.com/psrisaikiran24">GitHub</a>
+  </div>
+  <footer>© 2026 Srisaikiran Puchakayala</footer>
+ </div>
+</section>
+
+<script>
+{
+const jobs=[
+ {t:'Forward Deployed Engineer / Applied AI Engineer',c:'Baird',w:'Milwaukee, WI · Jan 2025 to present',b:[
+  'Build retrieval-augmented generation pipelines and LangChain and LangGraph agents that answer questions over internal business documents.',
+  'Work directly with business teams to turn their workflows into AI-assisted tools, from requirements through deployment and support.',
+  'Index documents in Pinecone and FAISS vector stores and connect agents to OpenAI and Anthropic models.',
+  'Expose AI features through Python REST APIs and integrate them with existing systems on AWS and Azure.'],
+  e:'Python, LangChain, LangGraph, Pinecone, FAISS, OpenAI and Anthropic APIs, REST APIs, AWS, Azure'},
+ {t:'Software Engineer',c:'Justpay Solutions',w:'Bangalore, India · Jan 2021 to Nov 2023',b:[
+  'Developed backend services for payment workflows in Java and Spring Boot and C# and .NET Core.',
+  'Built REST APIs and Kafka-based integrations between internal systems and partner platforms.',
+  'Contributed React and Node.js features for internal tools and dashboards.',
+  'Wrote tests, supported releases and resolved production issues.'],
+  e:'Java, Spring Boot, C#, .NET Core, Kafka, Node.js, React, Redux, SQL, REST APIs'}];
+const esc=s=>s.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><h3>${esc(j.c)}</h3><div class="meta">${esc(j.t)}<br>${esc(j.w)}</div><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="env">Environment: ${esc(j.e)}</div></div>`).join('');
+const sk=[
+ ['Applied AI','RAG pipelines, LangChain, LangGraph, AI agents, OpenAI API, Anthropic API, Prompt engineering, Reinforcement learning'],
+ ['Data and vector stores','Pinecone, FAISS, SQL, Kafka'],
+ ['Backend','Python, Java, Spring Boot, C#, .NET Core, Go, Kotlin, C++, REST APIs'],
+ ['Frontend','React, Redux, Node.js'],
+ ['Cloud and infrastructure','AWS, Azure, GCP, Kubernetes'],
+ ['Networking','VLANs, inter-VLAN routing, Cisco IOS and IOS XE, Meraki, Cisco Nexus, SolarWinds']];
+document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.split(', ').map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
